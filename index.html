@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>International Robowars — Techfest IIT Bombay</title>
+  <meta name="description" content="International Robowars at Techfest IIT Bombay — robots, sparks and competition. Join the excitement!" />
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top">Robowars</a>
+      <button class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation">
+        ☰
+      </button>
+      <ul id="primary-navigation" class="nav-list" hidden>
+        <li><a href="#about">About</a></li>
+        <li><a href="#rules">Rules</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <section class="hero" role="banner" aria-labelledby="hero-title">
+      <h1 id="hero-title">International Robowars</h1>
+      <p class="tagline">Steel. Sparks. Strategy. Experience robotics energy at Techfest IIT Bombay.</p>
+      <p class="cta-row">
+        <a class="btn primary" href="#contact">Get Involved</a>
+        <a class="btn ghost" href="https://www.instagram.com/reel/DP6bDu9ibk-/" target="_blank" rel="noopener noreferrer">Watch Reel</a>
+      </p>
+    </section>
+  </header>
+
+  <main>
+    <section id="about" class="panel" aria-labelledby="about-title">
+      <h2 id="about-title">About the Event</h2>
+      <p>International Robowars brings together engineering teams from around the world to compete in high-intensity robot combat. Expect design, tactics, and non-stop action.</p>
+    </section>
+
+    <section id="rules" class="panel" aria-labelledby="rules-title">
+      <h2 id="rules-title">Quick Rules</h2>
+      <ul>
+        <li>Weight & size classes are enforced.</li>
+        <li>Safety first — protective measures mandatory.</li>
+        <li>Matches follow a knockout & judges' decision format.</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="panel" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact & Registration</h2>
+      <p>Have questions or want to register your team? Use the form below.</p>
+
+      <form id="contactForm" novalidate aria-describedby="form-note">
+        <div class="form-row">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" inputmode="text" required minlength="2" aria-required="true" />
+          <p class="error" id="nameError" aria-live="polite"></p>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" required aria-required="true" />
+          <p class="error" id="emailError" aria-live="polite"></p>
+        </div>
+
+        <div class="form-row">
+          <label for="team">Team / College (optional)</label>
+          <input id="team" name="team" type="text" />
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message / Requirements</label>
+          <textarea id="message" name="message" rows="5" required aria-required="true" minlength="10"></textarea>
+          <p class="error" id="messageError" aria-live="polite"></p>
+        </div>
+
+        <p id="form-note" class="muted">We won't share your email. This demo uses client-side validation only.</p>
+
+        <div class="form-row">
+          <button type="submit" class="btn primary">Send Message</button>
+          <button type="reset" class="btn ghost">Reset</button>
+        </div>
+
+        <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+      </form>
+
+      <aside class="social" aria-label="Social links">
+        <p>Follow: <a href="https://instagram.com/techfest_iitbombay" target="_blank" rel="noopener noreferrer">@techfest_iitbombay</a></p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>© Techfest IIT Bombay • International Robowars</p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
